@@ -1,0 +1,25 @@
+# Data files
+*.db
+*.jsonl
+*.jsonl.zip
+*.json
+*.rofl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
